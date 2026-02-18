@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Royal Holloway Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7849d965-5d3f-4d9b-988d-dcdcc65e0c85@rhevents
+DTSTAMP:20260218T032440Z
+DTSTART:20260304T140000Z
+DTEND:20260304T160000Z
+SUMMARY:Diversity in STEM Kick-Off: Charity Eggs Drop Challenge - in support of RHUL Transition Fund  - Engineering Society
+DESCRIPTION:The 'Diversity in STEM' campaign is kicking off! \nWhether you're an engineer or not\, come along and design a protective device for your fresh\, new egg. \nThis event will have a minimum donation of £2 per egg\, and all profits will be for charity uses.  
+LOCATION:Crosslands Bar\, Founders' South Quad
+END:VEVENT
+END:VCALENDAR
